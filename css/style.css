@@ -1,0 +1,31 @@
+
+.in {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+
+}
+#pierwszy {
+    background-color: red;
+    transition: width 2s ease;
+}
+#pierwszy:hover {
+    width: 300px;
+}
+#drugi {
+    background-color: blue;
+    transition: height 2s ease;
+}
+#drugi:hover {
+    height: 300px;
+}
+
+#trzeci {
+    background-color: green;
+    transition: width 2s ease, height 2s ease;
+
+}
+#trzeci:hover {
+    width: 300px;
+    height: 300px;
+}
